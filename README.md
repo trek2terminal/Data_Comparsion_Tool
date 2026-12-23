@@ -4,6 +4,12 @@ A browser-based data reconciliation and map preparation tool for utility field o
 
 The tool helps teams compare Master, Surveyed, and Installed datasets, identify missing or incomplete records, validate key and coordinate fields, filter rows, and export Google My Maps-ready Excel or CSV layers.
 
+## Live Application
+
+The latest version is available on GitHub Pages:
+
+**[Open the Data Comparison Tool](https://trek2terminal.github.io/Data_Comparsion_Tool/)**
+
 ## Why This Project Exists
 
 Field and back-office exports are often inconsistent: account numbers can use different formatting, coordinates may be missing or invalid, duplicate keys can exist, and regional teams need smaller map layers instead of large spreadsheets.
